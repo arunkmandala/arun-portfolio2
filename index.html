@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050505">
+  <title>ARUN | Beyond the Screen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <meta name="google-site-verification" content="YOUR_CODE" />
+</head>
+<body>
+
+  <div id="loader">
+    <div class="loader-logo">A<span>.</span></div>
+    <p>ENTERING THE UNKNOWN</p>
+    <div class="loader-track"><span></span></div>
+    <div class="loader-status">INITIALIZING DIGITAL UNIVERSE</div>
+  </div>
+
+  <canvas id="universe"></canvas>
+  <div class="cursor-glow"></div>
+  <div class="noise"></div>
+
+  <header class="topbar">
+    <a href="#home" class="brand">A<span>.</span></a>
+    <nav>
+      <a href="#home">HOME</a>
+      <a href="#about">IDENTITY</a>
+      <a href="#projects">MISSIONS</a>
+      <a href="#contact">CONNECT</a>
+    </nav>
+    <button class="sound-button" id="soundToggle">◉ SOUND OFF</button>
+  </header>
+
+  <div class="side-label">INDEPENDENT MIND / DIGITAL WORLD</div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> DIGITAL UNIVERSE // 001</div>
+        <div class="hero-title">
+          <h1>BEYOND</h1>
+          <h1 class="gold-title">THE SCREEN<span>.</span></h1>
+        </div>
+        <p class="intro">
+          I don't just want to use technology.<br>
+          I want to understand it, challenge it and build with it.
+        </p>
+        <div class="hero-buttons">
+          <a class="gold-button" href="#projects">EXPLORE THE UNIVERSE <span>↗️</span></a>
+          <button class="voice-button" id="voiceButton">◎ TALK TO MY WORLD</button>
+        </div>
+        <div class="hero-meta">
+          <span>COMPUTER SCIENCE STUDENT</span>
+          <span>HYDERABAD, INDIA</span>
+        </div>
+      </div>
+
+      <div class="portrait-stage">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <div class="portrait-glow"></div>
+        <div class="portrait-frame">
+          <img id="profilePhoto" src="assets/profile.jpg" alt="Arun's portrait">
+          <div class="portrait-placeholder" id="photoPlaceholder">A<span>.</span></div>
+        </div>
+        <div class="orbit-point"></div>
+        <div class="photo-label">THE HUMAN BEHIND THE CODE</div>
+        <div class="photo-index">SUBJECT 001</div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>17° 26' N / 78° 22' E</span>
+        <span class="scroll-cue">SCROLL TO DESCEND <span>↓</span></span>
+        <span>EST. 2007</span>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-tag">01 — THE IDENTITY</div>
+      <div class="about-grid">
+        <div>
+          <p class="giant-quote">CURIOUS<br>BY <span>NATURE.</span></p>
+        </div>
+        <div class="about-copy">
+          <p class="small-gold">A MIND IN PROGRESS</p>
+          <h2>Not here to follow the ordinary.</h2>
+          <p>
+            I'm Arun, a Computer Science student exploring the intersection
+            of technology, creativity and problem-solving.
+          </p>
+          <p>
+            My interests include cybersecurity, software development and
+            discovering how the digital world works beneath the surface.
+          </p>
+          <div class="status-line"><span></span> CURRENTLY LEARNING & BUILDING</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="section-tag">02 — THE TOOLKIT</div>
+      <h2>TOOLS OF <span>CREATION.</span></h2>
+      <div class="skill-grid">
+        <div class="skill-card"><span>01</span><h3>PROGRAMMING</h3><p>Java · HTML · CSS · JavaScript</p></div>
+        <div class="skill-card"><span>02</span><h3>CYBERSECURITY</h3><p>Exploring networks, security and ethical hacking</p></div>
+        <div class="skill-card"><span>03</span><h3>WEB CREATION</h3><p>Building interactive digital experiences</p></div>
+        <div class="skill-card"><span>04</span><h3>PROBLEM SOLVING</h3><p>Learning by experimenting and building</p></div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="section-tag">03 — THE MISSIONS</div>
+      <h2>IDEAS BECOME <span>REALITY.</span></h2>
+      <div class="project-card">
+        <div class="project-number">MISSION_001</div>
+        <div class="project-info">
+          <h3>COLLEGE GALAXY</h3>
+          <p>An e-commerce project designed around college records and stationery.</p>
+          <span>WEB DEVELOPMENT / PROJECT</span>
+        </div>
+        <div class="project-arrow">↗️</div>
+      </div>
+      <div class="project-card">
+        <div class="project-number">MISSION_002</div>
+        <div class="project-info">
+          <h3>BEYOND THE SCREEN</h3>
+          <p>This interactive portfolio — an experiment in immersive web design.</p>
+          <span>THREE.JS / CREATIVE DEVELOPMENT</span>
+        </div>
+        <div class="project-arrow">↗️</div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-tag">04 — OPEN CHANNEL</div>
+      <p class="small-gold">THE NEXT CONNECTION STARTS HERE</p>
+      <h2>LET'S CREATE<br><span>THE UNEXPECTED.</span></h2>
+      <a class="gold-button" href="mailto:your-email@example.com">SEND A MESSAGE ↗️</a>
+      <p class="contact-note">Replace the email address in the code with your real email.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>ARUN ©️ 2026</span>
+    <span>BUILT WITH CURIOSITY.</span>
+    <button id="commandHint">PRESS K FOR COMMANDS</button>
+  </footer>
+
+  <div class="voice-status" id="voiceStatus">VOICE SYSTEM READY</div>
+
+  <div class="command-overlay" id="commandOverlay">
+    <div class="command-box">
+      <div class="command-heading">
+        <span>UNIVERSE CONTROL</span>
+        <button id="closeCommands">ESC ✕</button>
+      </div>
+      <p>SELECT A DESTINATION</p>
+      <button class="command-item" data-target="home">01 / HOME <span>↗️</span></button>
+      <button class="command-item" data-target="about">02 / IDENTITY <span>↗️</span></button>
+      <button class="command-item" data-target="skills">03 / TOOLKIT <span>↗️</span></button>
+      <button class="command-item" data-target="projects">04 / MISSIONS <span>↗️</span></button>
+      <button class="command-item" data-target="contact">05 / CONTACT <span>↗️</span></button>
+      <div class="command-footer">A SMALL WINDOW INTO A BIGGER UNIVERSE</div>
+    </div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
